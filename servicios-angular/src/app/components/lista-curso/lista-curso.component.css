@@ -1,4 +1,4 @@
-.curso-item {
+.seccion-3{
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -24,7 +24,7 @@
   font-size: 12px;
 }
 
-.btn-estado {
+.seccion-3-boton-estado {
   background-color: orange;
   border: none;
   padding: 6px 10px;
@@ -33,7 +33,7 @@
   cursor: pointer;
 }
 
-.btn-eliminar {
+.btn-seccion-3-boton-eliminar {
   background-color: red;
   color: white;
   border: none;

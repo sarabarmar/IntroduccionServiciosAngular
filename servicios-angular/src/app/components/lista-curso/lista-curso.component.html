@@ -1,13 +1,28 @@
-<div *ngFor="let curso of cursos; let i = index">
+<div class="seccion-3">
+    <h2 class="seccion-3-titulo">Cursos registrados</h2>
 
-  <h4>{{ curso.nombre }}</h4>
+    <div *ngIf="cursos.length === 0">
+        <h3>No hay cursos registrados</h3>
+    </div>
 
-  <p>Duración: {{ curso.duracion }} horas</p>
+    <div *ngFor="let curso of cursos; let i = index" class="curso-item">
+        <div>
+            <h4>{{ curso.nombre }}</h4>
+            <p>Duracion: {{ curso.duracion }} horas</p>
 
-  <span [ngClass]="curso.estado ? 'estado-activo' : 'estado-inactivo'">{{ curso.estado ? 'Activo' : 'Inactivo' }}</span>
+            <span [ngClass]="curso.estado ? 'estado-activo' : 'estado-inactivo'">
+                {{ curso.estado ? 'Activo' : 'Inactivo' }}
+            </span>
+        </div>
 
-  <button (click)="cambiarEstado(i)">{{ curso.estado ? 'Desactivar' : 'Activar' }}</button>
+        <div>
+            <button class="seccion-3-boton-estado" (click)="cambiarEstado(i)">
+                {{ curso.estado ? 'Desactivar' : 'Activar' }}
+            </button>
 
-  <button (click)="eliminar(i)">Eliminar</button>
-
+            <button class="seccion-3-boton-eliminar" (click)="eliminar(i)">
+                Eliminar
+            </button>
+        </div>
+    </div>
 </div>
