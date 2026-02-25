@@ -1,1 +1,13 @@
-<p>lista-curso works!</p>
+<div *ngFor="let curso of cursos; let i = index">
+
+  <h4>{{ curso.nombre }}</h4>
+
+  <p>Duración: {{ curso.duracion }} horas</p>
+
+  <span [ngClass]="curso.estado ? 'estado-activo' : 'estado-inactivo'">{{ curso.estado ? 'Activo' : 'Inactivo' }}</span>
+
+  <button (click)="cambiarEstado(i)">{{ curso.estado ? 'Desactivar' : 'Activar' }}</button>
+
+  <button (click)="eliminar(i)">Eliminar</button>
+
+</div>

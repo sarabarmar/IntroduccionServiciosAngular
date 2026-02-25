@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import { CursoService } from '../../services/curso.service';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-lista-curso',
   standalone: true,
-  imports: [],
+  imports: [CommonModule],
   templateUrl: './lista-curso.component.html',
   styleUrl: './lista-curso.component.css'
 })

@@ -1,10 +1,12 @@
 import { Component } from '@angular/core';
 import { CursoService } from '../../services/curso.service';
+import { FormsModule } from '@angular/forms';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-registro-curso',
   standalone: true,
-  imports: [],
+  imports: [FormsModule, CommonModule],
   templateUrl: './registro-curso.component.html',
   styleUrl: './registro-curso.component.css'
 })

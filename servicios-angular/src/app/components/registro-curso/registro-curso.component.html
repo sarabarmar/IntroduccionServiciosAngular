@@ -1,11 +1,12 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registro - Curso</title>
-</head>
-<body>
-    
-</body>
-</html>
+<div class="seccion-2">
+    <h2 class="seccion-2-titulo">Registrar nuevo curso</h2>
+
+<input type="text" [(ngModel)] ="nombre" placeholder="Nombre del curso">
+<input type="number" [(ngModel)] ="duracion" placeholder="Duracion (horas)">
+<select [(ngModel)]="nivel">
+    <option value="Basico">Basico</option>
+    <option value="Intermedio">Intermedio</option>
+    <option value="Avanzado">Avanzado</option>
+</select>
+<button class="seccion-2-boton" (click) = "registrarCurso()">Agregar Curso</button>
+</div>
